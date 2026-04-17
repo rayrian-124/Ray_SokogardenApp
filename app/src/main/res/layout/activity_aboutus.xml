@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutUsActivity"
+    android:background="@color/white">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About us"
+            android:textSize="30sp"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:padding="20dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/shape1"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to our Ecommerce app,a simple and user friendly platform designed yo make online shopping easy and accessible for everyone.Users can quickly sign up to create an account,securely sign in,and browse a wide range of products with detailed description and images.Our seamless Checkout process allows customers tp pay conveniently using M-pesas"
+            android:textsize="22sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_margin="10dp"
+            android:id="@+id/aboutxt"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/listenbtn"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:padding="10dp"
+            android:text="LIsen to text"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/speechtxt"
+            android:textColor="@color/white"
+            android:text="Text will appear here"
+            android:padding="10dp"
+            />
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/speakBtn"
+                android:text="tap to speak"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:backgroundTint="@color/black"
+                android:layout_margin="20dp"/>
+
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>
